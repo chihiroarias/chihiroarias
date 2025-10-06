@@ -19,13 +19,14 @@ I'm a **Full-Stack Developer** and **Programming Analyst** with experience build
 - **Testing & APIs:** Postman, REST, SoapUI  
 
 ## Education  
-- 🎓 Artificial Intelligence and Data Science Engineering | UCU (2025 – Present)  
-- 🎓 Programming Analyst | Universidad ORT (2021 – 2024)  
-- 🎓 Web Programmer | Universidad ORT (2021 – 2023)  
+-  Artificial Intelligence and Data Science Engineering | UCU (2025 – Present)  
+-  Programming Analyst | Universidad ORT (2021 – 2024)  
+-  Web Programmer | Universidad ORT (2021 – 2023)  
 
 ## Languages  
-- 🇺🇾 Spanish: Native  
-- 🇧🇷 Portuguese: Advanced fluency, Intermediate reading and writing  
+- **🇺🇾 Spanish:** Native  
+- **🇧🇷 Portuguese:** Advanced fluency, Intermediate reading and writing - Celpe Bras Certified
+- **🇺🇸 English:** Intermediate
 
 ## Let’s Connect  
 I'm always open to discussing new opportunities, collaborations, or the future of technology.  
