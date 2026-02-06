@@ -1,35 +1,62 @@
 # Bruno Arias  
-**Full-Stack Developer | Node.js | React | JavaScript | Open to new projects and challenges**  
+**Backend Engineer | Distributed Systems | Node.js · NestJS · PostgreSQL**
 
-## Professional Overview  
-I'm a **Full-Stack Developer** and **Programming Analyst** with experience building internal management platforms and customer self-service portals. I'm passionate about solving complex problems and modeling business logic, skills I complement with my ongoing studies in **Artificial Intelligence and Data Science Engineering**. I thrive in environments where I can contribute to technical decisions and grow with challenging projects.
+## Professional Profile  
+Backend Engineer with a strong focus on **architecture, system reliability, and business-critical integrations**.  
+I design and build **scalable backend systems**, event-driven services, and platforms that connect real-world processes with robust software solutions.
 
-## What You'll Find Here  
-- **Full-Stack Projects:** Applications built with React, Node.js, Express, and PostgreSQL.  
-- **DevOps & CI/CD:** Experience with Heroku, Cloudflare, and automated deployment processes.  
-- **Cloud Integrations:** Implementation of AWS S3 for file handling and AWS SES for automated communications.  
-- **Government Interoperability:** XML and SOAP/REST integrations for regulatory compliance.  
-- **UX/UI Improvements:** Refactoring React components to enhance usability and maintainability.  
+I have hands-on experience working on **production systems**, integrating external platforms, automating core business workflows, and making architectural decisions that directly impact system stability and growth.
 
-## Technologies & Tools  
-- **Backend:** Node.js, Express, Prisma, AWS S3, XML, SOAP/REST  
-- **Frontend:** React, React Router, HTML  
-- **Database:** PostgreSQL  
-- **Version Control:** Git, GitHub  
-- **Testing & APIs:** Postman, REST, SoapUI  
+Currently expanding my technical depth through formal studies in **Artificial Intelligence and Data Science Engineering**, with a long-term focus on intelligent systems and data-driven products.
+
+---
+
+## What You’ll Find in This GitHub  
+This profile reflects **real production work**, not tutorials.
+
+- **Backend Architecture:**  
+  Microservices, modular monoliths, and event-driven systems built with Node.js and NestJS.
+
+- **Critical Integrations:**  
+  Government and enterprise integrations using XML, SOAP, and REST, connecting external systems to core business logic.
+
+- **Data & Persistence:**  
+  PostgreSQL schema design, ORM mapping (Prisma, Drizzle), and consistency-focused data modeling.
+
+- **Infrastructure & Reliability:**  
+  Dockerized services, AWS (S3, SES), CI/CD pipelines, and production-oriented deployment workflows.
+
+- **Frontend as a System Interface:**  
+  React / Next.js used pragmatically to support backend workflows, not as isolated UI experiments.
+
+---
+
+## Tech Stack  
+**Backend:** Node.js, NestJS, Express, NATS, Prisma, Drizzle  
+**Frontend:** React, Next.js  
+**Database:** PostgreSQL  
+**Cloud & DevOps:** Docker, AWS (S3, SES), Heroku, Cloudflare  
+**Testing & Tooling:** Jest, Git, GitHub, Postman  
+**Integrations:** REST, SOAP, XML  
+
+---
 
 ## Education  
--  Artificial Intelligence and Data Science Engineering | UCU (2025 – Present)  
--  Programming Analyst | Universidad ORT (2021 – 2024)  
--  Web Programmer | Universidad ORT (2021 – 2023)  
+- **Artificial Intelligence & Data Science Engineering** — Universidad Católica del Uruguay (In progress)  
+- **Programming Analyst** — Universidad ORT Uruguay  
+- **Web Programmer** — Universidad ORT Uruguay  
+
+---
 
 ## Languages  
-- **🇺🇾 Spanish:** Native  
-- **🇧🇷 Portuguese:** Advanced fluency, Intermediate reading and writing - Celpe Bras Certified
-- **🇺🇸 English:** Intermediate
+- 🇺🇾 Spanish — Native  
+- 🇧🇷 Portuguese — Advanced (Celpe-Bras Certified)  
+- 🇺🇸 English — Intermediate  
 
-## Let’s Connect  
-I'm always open to discussing new opportunities, collaborations, or the future of technology.  
-- **Email:** [ariasssb@gmail.com](mailto:ariasssb@gmail.com)  
-- **LinkedIn:** [Bruno Arias](www.linkedin.com/in/bruno-arias-cuña) 
-- **Phone:** +598 95 373 053  
+---
+
+## Contact  
+If you’re building **non-trivial systems** and need someone who understands backend complexity:
+
+- Email: [ariasssb@gmail.com](mailto:ariasssb@gmail.com)  
+- LinkedIn: https://www.linkedin.com/in/bruno-arias-cu%C3%B1a/  
